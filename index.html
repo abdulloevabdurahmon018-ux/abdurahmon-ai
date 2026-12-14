@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdurahmon AI</title>
+<style>
+body {
+  margin: 0;
+  background: #111827;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+h1 { color: #38bdf8; margin-top: 35px; }
+#chat {
+  padding: 15px;
+  height: 65vh;
+  overflow-y: auto;
+}
+input {
+  width: 65%;
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+}
+button {
+  padding: 13px;
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<h1>Abdurahmon AI 🤖</h1>
+<div id="chat">
+  Салом! Ман Abdurahmon AI ҳастам.
+</div>
+<input id="msg" placeholder="Саволатро навис...">
+<button onclick="send()">Фиристодан</button>
+
+<script>
+function send() {
+  let m = document.getElementById("msg");
+  if (!m.value.trim()) return;
+  document.getElementById("chat").innerHTML +=
+  "<p>Ту: " + m.value + "</p><p>AI: Салом! Паёмат қабул шуд.</p>";
+  m.value = "";
+}
+</script>
+</body>
+</html>
